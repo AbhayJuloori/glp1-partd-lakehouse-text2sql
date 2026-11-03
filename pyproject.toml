@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "glp1-lakehouse"
+version = "0.1.0"
+description = "Medallion pipeline over CMS Part D prescriber data with GLP-1 marts and an evaluated text to SQL agent"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+  "pyspark==3.5.3",
+  "delta-spark==3.2.1",
+  "pandas>=2.1",
+  "pyarrow>=14",
+  "mlflow>=2.14",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "matplotlib>=3.8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
