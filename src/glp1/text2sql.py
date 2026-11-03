@@ -16,7 +16,7 @@ import urllib.request
 from glp1.config import REPO_ROOT
 
 OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
-DEFAULT_MODEL = os.environ.get("TEXT2SQL_MODEL", "google/gemma-4-31b-it:free")
+DEFAULT_MODEL = os.environ.get("TEXT2SQL_MODEL", "nvidia/nemotron-3-ultra-550b-a55b:free")
 PROMPT_VERSION = "v1"
 
 SYSTEM = """You write Spark SQL for a Medicare Part D analytics lakehouse.
@@ -47,7 +47,7 @@ def extract_sql(text: str) -> str:
 
 def chat(messages: list[dict], model: str = DEFAULT_MODEL, api_key: str | None = None, retries: int = 3) -> dict:
     key = api_key or os.environ["OPENROUTER_API_KEY"]
-    body = json.dumps({"model": model, "messages": messages, "temperature": 0, "max_tokens": 1500}).encode()
+    body = json.dumps({"model": model, "messages": messages, "temperature": 0, "max_tokens": 4000}).encode()
     for attempt in range(retries):
         req = urllib.request.Request(
             OPENROUTER_URL, data=body,
@@ -73,7 +73,11 @@ class Text2SQL:
 
     def answer(self, question: str) -> dict:
         msgs = [{"role": "system", "content": self.system}, {"role": "user", "content": question}]
-        resp = self.llm(msgs, model=self.model)
+        try:
+            resp = self.llm(msgs, model=self.model)
+        except Exception as e:  # provider outage or rate limit: scored as a miss, not skipped
+            return {"question": question, "sql": "", "repaired": False, "rows": None,
+                    "error": f"llm_unavailable: {str(e)[:200]}", "latency_s": None, "returned_model": None, "tokens": None}
         raw = resp["choices"][0]["message"]["content"] or ""
         sql = extract_sql(raw)
         rec = {"question": question, "sql": sql, "repaired": False, "error": None,
@@ -85,10 +89,10 @@ class Text2SQL:
             err = str(e).split("\n")[0][:500]
             msgs += [{"role": "assistant", "content": raw},
                      {"role": "user", "content": f"Spark raised: {err}\nReturn a corrected query only."}]
-            resp = self.llm(msgs, model=self.model)
-            sql = extract_sql(resp["choices"][0]["message"]["content"] or "")
-            rec.update(sql=sql, repaired=True)
             try:
+                resp = self.llm(msgs, model=self.model)
+                sql = extract_sql(resp["choices"][0]["message"]["content"] or "")
+                rec.update(sql=sql, repaired=True)
                 rec["rows"] = [tuple(r) for r in self.spark.sql(sql).collect()]
             except Exception as e2:
                 rec["error"] = str(e2).split("\n")[0][:500]
