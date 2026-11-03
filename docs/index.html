@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GLP-1 Part D Lakehouse</title>
+<meta name="description" content="Medallion pipeline over 128 million CMS Part D prescriber-drug rows with GLP-1 marts, and a text to SQL agent scored on a hand-written golden set.">
+<style>
+:root { --bg:#fbfbfa; --fg:#1d1f23; --muted:#5c616b; --card:#ffffff; --line:#e3e4e7; --accent:#2f6fb0; --ok:#2e7d4f; --bad:#b3261e; }
+@media (prefers-color-scheme: dark) { :root { --bg:#16181c; --fg:#e8e9eb; --muted:#a2a7b0; --card:#1f2228; --line:#30343b; --accent:#6aa6e6; --ok:#6cc58f; --bad:#f2b8b5; } }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif; }
+main { max-width:960px; margin:0 auto; padding:40px 16px 64px; }
+h1 { font-size:1.9rem; line-height:1.2; margin:0 0 8px; }
+h2 { font-size:1.2rem; margin:40px 0 12px; }
+h3 { font-size:1rem; margin:20px 0 8px; color:var(--muted); }
+p.lede { color:var(--muted); margin:0 0 24px; max-width:720px; }
+.kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:12px; }
+.kpi { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; }
+.kpi b { display:block; font-size:1.5rem; font-variant-numeric:tabular-nums; }
+.kpi span { color:var(--muted); font-size:.85rem; }
+figure { margin:0; background:#fff; border:1px solid var(--line); border-radius:10px; padding:8px; }
+figure img { width:100%; height:auto; display:block; }
+figcaption { color:#5c616b; font-size:.85rem; padding:6px 4px 2px; }
+.grid2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:16px; }
+.tablewrap { overflow-x:auto; }
+table { border-collapse:collapse; width:100%; font-variant-numeric:tabular-nums; font-size:.92rem; }
+th, td { text-align:right; padding:6px 10px; border-bottom:1px solid var(--line); white-space:nowrap; }
+th:first-child, td:first-child { text-align:left; }
+th { color:var(--muted); font-weight:600; }
+td.ok { color:var(--ok); font-weight:600; } td.bad { color:var(--bad); font-weight:600; }
+pre { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px; overflow-x:auto; font-size:.85rem; }
+.flow { display:flex; flex-wrap:wrap; gap:8px; align-items:center; font-size:.9rem; }
+.flow span { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:6px 10px; }
+.flow i { color:var(--muted); font-style:normal; }
+a { color:var(--accent); }
+ul { padding-left:20px; }
+footer { color:var(--muted); font-size:.85rem; margin-top:48px; }
+td.wrap { white-space:normal; text-align:left; max-width:420px; font-family:ui-monospace,Menlo,monospace; font-size:.8rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>GLP-1 prescribing in Medicare Part D</h1>
+<p class="lede">A bronze, silver and gold pipeline in PySpark and Delta Lake over five years of CMS Medicare Part D Prescribers by Provider and Drug files (2019 to 2023, about 25 million rows a year), with marts for GLP-1 claims, spend and prescribers by molecule, brand, specialty and state. On top, a text to SQL agent answers commercial questions in Spark SQL from documented schemas, scored by execution accuracy on 40 hand-written questions and logged to MLflow.</p>
+
+<div class="kpis" id="kpis"></div>
+
+<h2>GLP-1 market in Part D</h2>
+<div class="grid2">
+<figure><img src="assets/cost_by_molecule.png" alt="GLP-1 Part D drug cost by molecule, 2019 to 2023"><figcaption>Total drug cost (plan, beneficiary and other payments) for prescriber-drug rows CMS publishes. Grouped by generic name because brand lists change every year.</figcaption></figure>
+<figure><img src="assets/glp1_share.png" alt="GLP-1 share of all Part D cost and claims"><figcaption>Part D did not cover drugs used only for weight loss in these years, so this volume is mostly type 2 diabetes.</figcaption></figure>
+<figure><img src="assets/claims_by_specialty.png" alt="GLP-1 claims by prescriber specialty"><figcaption>Primary care and nurse practitioners write far more GLP-1 claims than endocrinologists.</figcaption></figure>
+<figure><img src="assets/claims_by_state.png" alt="Top 15 states by GLP-1 claims"><figcaption>State of the prescriber's practice address.</figcaption></figure>
+</div>
+<div class="tablewrap" style="margin-top:12px"><table id="mol"><thead><tr><th>Molecule</th><th>2019 claims</th><th>2023 claims</th><th>2023 cost</th><th>2023 prescribers</th><th>2023 cost per 30-day fill</th></tr></thead><tbody></tbody></table></div>
+
+<h2>Text to SQL agent</h2>
+<p id="t2s-lede"></p>
+<figure><img src="assets/text2sql_accuracy.png" alt="Execution accuracy by question type"></figure>
+<div class="tablewrap" style="margin-top:12px"><table id="t2s"><thead><tr><th>ID</th><th>Question</th><th>Generated SQL</th><th>Match</th></tr></thead><tbody></tbody></table></div>
+
+<h2>Pipeline</h2>
+<div class="tablewrap"><table id="recon"><thead><tr><th>Reconciliation stage</th><th>Checks</th><th>Passed</th></tr></thead><tbody></tbody></table></div>
+
+<h2>Limitations</h2>
+<ul>
+<li>CMS drops prescriber-drug rows with fewer than 11 claims and blanks beneficiary counts under 11. Totals here are what CMS publishes, and beneficiary counts are lower bounds; rural and low-volume prescribers are undercounted.</li>
+<li>Part D excluded weight-loss-only drugs in 2019 to 2023 (Wegovy coverage for cardiovascular risk began in 2024), so this is not the obesity market.</li>
+<li>Drug cost is gross cost before manufacturer rebates.</li>
+<li>The agent's model is a free model served through OpenRouter (named on this page); scores are on our own 40-question golden set, not a public benchmark, and a set this small has wide error bars.</li>
+<li>Runs locally on Spark 3.5 and Delta 3.2 (about 17 minutes for 128 million rows on a laptop), not on a Databricks workspace.</li>
+</ul>
+
+<footer>Data: <a href="https://data.cms.gov/provider-summary-by-type-of-service/medicare-part-d-prescribers/medicare-part-d-prescribers-by-provider-and-drug">CMS Medicare Part D Prescribers by Provider and Drug</a>. Code: <a href="https://github.com/AbhayJuloori/glp1-partd-lakehouse-text2sql">github.com/AbhayJuloori/glp1-partd-lakehouse-text2sql</a>.</footer>
+</main>
+<script>
+const pct = (v, d = 1) => v == null ? "" : (v * 100).toFixed(d) + "%";
+const num = v => v == null ? "" : Math.round(v).toLocaleString("en-US");
+const usd = v => v >= 1e9 ? "$" + (v / 1e9).toFixed(2) + "B" : v >= 1e6 ? "$" + (v / 1e6).toFixed(1) + "M" : "$" + Math.round(v).toLocaleString("en-US");
+const esc = s => String(s ?? "").replace(/[&<>]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;"})[c]);
+const rows = (id, data) => { document.querySelector(`#${id} tbody`).innerHTML = data.map(r => "<tr>" + r.map(c => `<td${c && c.cls ? ` class="${c.cls}"` : ""}>${c && c.v !== undefined ? c.v : c}</td>`).join("") + "</tr>").join(""); };
+fetch("assets/kpis.json").then(r => r.json()).then(k => {
+  const T = k.totals, last = T[T.length - 1], first = T[0];
+  const bronzeRows = Object.values(k.layers.bronze).reduce((a, b) => a + b, 0);
+  const cards = [
+    [num(bronzeRows), "prescriber-drug rows, 2019-2023"], [usd(last.glp1_drug_cost), "GLP-1 cost, 2023"],
+    [(last.glp1_drug_cost / first.glp1_drug_cost).toFixed(1) + "x", "GLP-1 cost growth since 2019"],
+    [pct(last.glp1_cost_share), "of all Part D cost, 2023"], [num(last.glp1_prescribers), "GLP-1 prescribers, 2023"],
+  ];
+  if (k.text2sql) cards.push([pct(k.text2sql.summary.execution_accuracy, 0), "text to SQL execution accuracy"]);
+  document.getElementById("kpis").innerHTML = cards.map(([b, s]) => `<div class="kpi"><b>${b}</b><span>${s}</span></div>`).join("");
+  const M = k.molecule_year, mols = [...new Set(M.filter(r => r.data_year === last.data_year).map(r => r.molecule))];
+  rows("mol", mols.map(m => {
+    const a = M.find(r => r.molecule === m && r.data_year === first.data_year), b = M.find(r => r.molecule === m && r.data_year === last.data_year);
+    return [m, a ? num(a.claims) : "–", num(b.claims), usd(b.drug_cost), num(b.prescribers), "$" + Math.round(b.cost_per_fill).toLocaleString("en-US")];
+  }));
+  const g = {};
+  k.reconciliation.forEach(c => { g[c.stage] = g[c.stage] || [0, 0]; g[c.stage][0]++; if (c.passed) g[c.stage][1]++; });
+  rows("recon", Object.keys(g).sort().map(s => [s, g[s][0], { v: g[s][1], cls: g[s][1] === g[s][0] ? "ok" : "bad" }]));
+  if (k.text2sql) {
+    const s = k.text2sql.summary;
+    document.getElementById("t2s-lede").innerHTML = `Model: <code>${esc(k.text2sql.model)}</code> (free, via OpenRouter), temperature 0, one self-repair round when Spark raises. ${Math.round(s.execution_accuracy * s.n)} of ${s.n} questions return exactly the reference result set; ${s.sql_errors} ended in a SQL error and ${s.repaired} needed a repair round. Every miss returned the right rows plus columns the question did not ask for (scored as wrong under strict result-set matching).`;
+    rows("t2s", k.text2sql.records.map(r => [r.id, {v: esc(r.question), cls: "wrap"}, {v: esc(r.sql || r.error), cls: "wrap"}, {v: r.correct ? "yes" : "no", cls: r.correct ? "ok" : "bad"}]));
+  }
+});
+</script>
+</body>
+</html>

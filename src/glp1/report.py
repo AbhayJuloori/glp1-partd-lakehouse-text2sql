@@ -96,8 +96,8 @@ def main() -> None:
     ev = REPORTS / "text2sql_eval.json"
     if ev.exists():
         e = json.loads(ev.read_text())
-        kpis["text2sql"] = {"model": e["model"], "summary": e["summary"],
-                            "records": [{k: r.get(k) for k in ["id", "type", "question", "sql", "ref_sql", "correct", "error", "repaired"]}
+        kpis["text2sql"] = {"model": e["model"], "summary": e["summary"], "miss_categories": e.get("miss_categories"),
+                            "records": [{k: r.get(k) for k in ["id", "type", "question", "sql", "ref_sql", "correct", "error", "repaired", "miss_category"]}
                                         for r in e["records"]]}
         s = e["summary"]
         types = [k[3:] for k in s if k.startswith("ex_") and k != "execution_accuracy"]

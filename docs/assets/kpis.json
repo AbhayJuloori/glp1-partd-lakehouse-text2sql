@@ -1,0 +1,1632 @@
+{
+ "totals": [
+  {
+   "data_year": 2019,
+   "rows": 25401870,
+   "prescribers": 985533,
+   "claims": 1294902607,
+   "drug_cost": 137025088396.64,
+   "glp1_claims": 3638704,
+   "glp1_drug_cost": 3927039007.71,
+   "glp1_prescribers": 71577,
+   "glp1_claim_share": 0.0028100213717463,
+   "glp1_cost_share": 0.02865927001881
+  },
+  {
+   "data_year": 2020,
+   "rows": 25209729,
+   "prescribers": 983636,
+   "claims": 1291675282,
+   "drug_cost": 150776691854.88,
+   "glp1_claims": 4752325,
+   "glp1_drug_cost": 5593287389.04,
+   "glp1_prescribers": 87244,
+   "glp1_claim_share": 0.003679194814846662,
+   "glp1_cost_share": 0.03709649893648
+  },
+  {
+   "data_year": 2021,
+   "rows": 25231862,
+   "prescribers": 1017417,
+   "claims": 1291283853,
+   "drug_cost": 164225982254.35,
+   "glp1_claims": 6180577,
+   "glp1_drug_cost": 7889407664.22,
+   "glp1_prescribers": 103850,
+   "glp1_claim_share": 0.004786381387516661,
+   "glp1_cost_share": 0.0480399481003
+  },
+  {
+   "data_year": 2022,
+   "rows": 25869521,
+   "prescribers": 1057566,
+   "claims": 1327726106,
+   "drug_cost": 183158961883.13,
+   "glp1_claims": 8382895,
+   "glp1_drug_cost": 11315320065.15,
+   "glp1_prescribers": 129244,
+   "glp1_claim_share": 0.0063137231106006435,
+   "glp1_cost_share": 0.06177868638702
+  },
+  {
+   "data_year": 2023,
+   "rows": 26794878,
+   "prescribers": 1104162,
+   "claims": 1393568104,
+   "drug_cost": 212689454816.12,
+   "glp1_claims": 14082516,
+   "glp1_drug_cost": 19050638196.1,
+   "glp1_prescribers": 171805,
+   "glp1_claim_share": 0.010105366188834643,
+   "glp1_cost_share": 0.08957020559656
+  }
+ ],
+ "molecule_year": [
+  {
+   "data_year": 2019,
+   "molecule": "Dulaglutide",
+   "claims": 1849035,
+   "fills_30day": 2503107.19999999,
+   "drug_cost": 1934557985.32,
+   "prescribers": 49605,
+   "benes_lower_bound": 190310.0,
+   "rows_benes_suppressed": 40954,
+   "rows": 49605,
+   "cost_per_fill": 772.862618636552
+  },
+  {
+   "data_year": 2019,
+   "molecule": "Liraglutide",
+   "claims": 1085898,
+   "fills_30day": 1588022.1999999997,
+   "drug_cost": 1301267530.33,
+   "prescribers": 34973,
+   "benes_lower_bound": 96106.0,
+   "rows_benes_suppressed": 36811,
+   "rows": 41707,
+   "cost_per_fill": 819.4265359325582
+  },
+  {
+   "data_year": 2019,
+   "molecule": "Semaglutide",
+   "claims": 387438,
+   "fills_30day": 528629.5000000002,
+   "drug_cost": 403954706.8,
+   "prescribers": 12836,
+   "benes_lower_bound": 52482.0,
+   "rows_benes_suppressed": 10335,
+   "rows": 12836,
+   "cost_per_fill": 764.1546807357513
+  },
+  {
+   "data_year": 2019,
+   "molecule": "Exenatide",
+   "claims": 316291,
+   "fills_30day": 402027.000000001,
+   "drug_cost": 287220481.07,
+   "prescribers": 13778,
+   "benes_lower_bound": 11629.0,
+   "rows_benes_suppressed": 15216,
+   "rows": 15900,
+   "cost_per_fill": 714.4308244719864
+  },
+  {
+   "data_year": 2019,
+   "molecule": "Lixisenatide",
+   "claims": 42,
+   "fills_30day": 59.2,
+   "drug_cost": 38304.19,
+   "prescribers": 1,
+   "benes_lower_bound": NaN,
+   "rows_benes_suppressed": 1,
+   "rows": 1,
+   "cost_per_fill": 647.0302364864865
+  },
+  {
+   "data_year": 2020,
+   "molecule": "Dulaglutide",
+   "claims": 2486752,
+   "fills_30day": 3493569.0,
+   "drug_cost": 2849897422.87,
+   "prescribers": 63998,
+   "benes_lower_bound": 255687.0,
+   "rows_benes_suppressed": 52496,
+   "rows": 63998,
+   "cost_per_fill": 815.7552986272777
+  },
+  {
+   "data_year": 2020,
+   "molecule": "Liraglutide",
+   "claims": 951951,
+   "fills_30day": 1430324.6999999997,
+   "drug_cost": 1241424236.76,
+   "prescribers": 33993,
+   "benes_lower_bound": 68025.0,
+   "rows_benes_suppressed": 35789,
+   "rows": 39459,
+   "cost_per_fill": 867.9317617601096
+  },
+  {
+   "data_year": 2020,
+   "molecule": "Semaglutide",
+   "claims": 1018900,
+   "fills_30day": 1498126.999999996,
+   "drug_cost": 1215904533.82,
+   "prescribers": 27680,
+   "benes_lower_bound": 136710.0,
+   "rows_benes_suppressed": 22497,
+   "rows": 28497,
+   "cost_per_fill": 811.6164609675969
+  },
+  {
+   "data_year": 2020,
+   "molecule": "Exenatide",
+   "claims": 294693,
+   "fills_30day": 383862.50000000093,
+   "drug_cost": 286028407.65,
+   "prescribers": 13538,
+   "benes_lower_bound": 8893.0,
+   "rows_benes_suppressed": 14671,
+   "rows": 15184,
+   "cost_per_fill": 745.1324566739373
+  },
+  {
+   "data_year": 2020,
+   "molecule": "Lixisenatide",
+   "claims": 29,
+   "fills_30day": 49.0,
+   "drug_cost": 32787.94,
+   "prescribers": 1,
+   "benes_lower_bound": NaN,
+   "rows_benes_suppressed": 1,
+   "rows": 1,
+   "cost_per_fill": 669.1416326530613
+  },
+  {
+   "data_year": 2021,
+   "molecule": "Dulaglutide",
+   "claims": 3313160,
+   "fills_30day": 4718870.600000035,
+   "drug_cost": 4156252166.1,
+   "prescribers": 78837,
+   "benes_lower_bound": 389731.0,
+   "rows_benes_suppressed": 61879,
+   "rows": 78837,
+   "cost_per_fill": 880.7726505787145
+  },
+  {
+   "data_year": 2021,
+   "molecule": "Semaglutide",
+   "claims": 1922249,
+   "fills_30day": 2848472.2,
+   "drug_cost": 2466086261.23,
+   "prescribers": 47058,
+   "benes_lower_bound": 274941.0,
+   "rows_benes_suppressed": 41301,
+   "rows": 53004,
+   "cost_per_fill": 865.7575317849337
+  },
+  {
+   "data_year": 2021,
+   "molecule": "Liraglutide",
+   "claims": 750962,
+   "fills_30day": 1137718.2,
+   "drug_cost": 1051694879.78,
+   "prescribers": 29888,
+   "benes_lower_bound": 46268.0,
+   "rows_benes_suppressed": 31408,
+   "rows": 34080,
+   "cost_per_fill": 924.3896070046168
+  },
+  {
+   "data_year": 2021,
+   "molecule": "Exenatide",
+   "claims": 194163,
+   "fills_30day": 273126.9000000002,
+   "drug_cost": 215334956.57,
+   "prescribers": 9088,
+   "benes_lower_bound": 8658.0,
+   "rows_benes_suppressed": 8873,
+   "rows": 9375,
+   "cost_per_fill": 788.4062557368017
+  },
+  {
+   "data_year": 2021,
+   "molecule": "Lixisenatide",
+   "claims": 43,
+   "fills_30day": 54.4,
+   "drug_cost": 39400.54,
+   "prescribers": 2,
+   "benes_lower_bound": NaN,
+   "rows_benes_suppressed": 2,
+   "rows": 2,
+   "cost_per_fill": 724.2746323529412
+  },
+  {
+   "data_year": 2022,
+   "molecule": "Dulaglutide",
+   "claims": 4174280,
+   "fills_30day": 5968630.600000059,
+   "drug_cost": 5581472135.65,
+   "prescribers": 95389,
+   "benes_lower_bound": 534841.0,
+   "rows_benes_suppressed": 72206,
+   "rows": 95389,
+   "cost_per_fill": 935.1344570813185
+  },
+  {
+   "data_year": 2022,
+   "molecule": "Semaglutide",
+   "claims": 3434882,
+   "fills_30day": 5081996.300000022,
+   "drug_cost": 4667099435.13,
+   "prescribers": 77353,
+   "benes_lower_bound": 523186.0,
+   "rows_benes_suppressed": 67829,
+   "rows": 90052,
+   "cost_per_fill": 918.3594712829641
+  },
+  {
+   "data_year": 2022,
+   "molecule": "Liraglutide",
+   "claims": 569902,
+   "fills_30day": 854405.7000000001,
+   "drug_cost": 832373893.27,
+   "prescribers": 25187,
+   "benes_lower_bound": 27783.0,
+   "rows_benes_suppressed": 26463,
+   "rows": 28146,
+   "cost_per_fill": 974.2138813797707
+  },
+  {
+   "data_year": 2022,
+   "molecule": "Exenatide",
+   "claims": 164351,
+   "fills_30day": 228486.49999999988,
+   "drug_cost": 187665179.03,
+   "prescribers": 8450,
+   "benes_lower_bound": 5346.0,
+   "rows_benes_suppressed": 8185,
+   "rows": 8495,
+   "cost_per_fill": 821.3403375254122
+  },
+  {
+   "data_year": 2022,
+   "molecule": "Tirzepatide",
+   "claims": 39468,
+   "fills_30day": 44956.40000000003,
+   "drug_cost": 46700706.11,
+   "prescribers": 2034,
+   "benes_lower_bound": 5690.0,
+   "rows_benes_suppressed": 1678,
+   "rows": 2034,
+   "cost_per_fill": 1038.7999508412588
+  },
+  {
+   "data_year": 2022,
+   "molecule": "Lixisenatide",
+   "claims": 12,
+   "fills_30day": 12.0,
+   "drug_cost": 8715.96,
+   "prescribers": 1,
+   "benes_lower_bound": NaN,
+   "rows_benes_suppressed": 1,
+   "rows": 1,
+   "cost_per_fill": 726.3299999999999
+  },
+  {
+   "data_year": 2023,
+   "molecule": "Semaglutide",
+   "claims": 7171085,
+   "fills_30day": 10132234.699999843,
+   "drug_cost": 9670618798.11,
+   "prescribers": 136488,
+   "benes_lower_bound": 1166441.0,
+   "rows_benes_suppressed": 111048,
+   "rows": 161384,
+   "cost_per_fill": 954.4408597355281
+  },
+  {
+   "data_year": 2023,
+   "molecule": "Dulaglutide",
+   "claims": 4851616,
+   "fills_30day": 6779381.400000088,
+   "drug_cost": 6666365125.9,
+   "prescribers": 109569,
+   "benes_lower_bound": 607161.0,
+   "rows_benes_suppressed": 82333,
+   "rows": 109569,
+   "cost_per_fill": 983.3294120168417
+  },
+  {
+   "data_year": 2023,
+   "molecule": "Tirzepatide",
+   "claims": 1521598,
+   "fills_30day": 1792561.999999973,
+   "drug_cost": 1965517131.54,
+   "prescribers": 44382,
+   "benes_lower_bound": 164365.0,
+   "rows_benes_suppressed": 36161,
+   "rows": 44382,
+   "cost_per_fill": 1096.4848811589388
+  },
+  {
+   "data_year": 2023,
+   "molecule": "Liraglutide",
+   "claims": 425747,
+   "fills_30day": 622349.2000000008,
+   "drug_cost": 617334961.13,
+   "prescribers": 19787,
+   "benes_lower_bound": 20860.0,
+   "rows_benes_suppressed": 20910,
+   "rows": 22195,
+   "cost_per_fill": 991.9430460101809
+  },
+  {
+   "data_year": 2023,
+   "molecule": "Exenatide",
+   "claims": 112470,
+   "fills_30day": 154924.89999999994,
+   "drug_cost": 130802179.42,
+   "prescribers": 6202,
+   "benes_lower_bound": 3315.0,
+   "rows_benes_suppressed": 6035,
+   "rows": 6225,
+   "cost_per_fill": 844.2941026264988
+  }
+ ],
+ "brand_latest": [
+  {
+   "data_year": 2023,
+   "molecule": "Semaglutide",
+   "brand_name": "Ozempic",
+   "claims": 6416007,
+   "fills_30day": 8962225.999999886,
+   "drug_cost": 8535565766.47,
+   "prescribers": 131910,
+   "benes_lower_bound": 1089531.0,
+   "rows_benes_suppressed": 85885,
+   "rows": 131910,
+   "cost_per_fill": 952.3934976054061
+  },
+  {
+   "data_year": 2023,
+   "molecule": "Dulaglutide",
+   "brand_name": "Trulicity",
+   "claims": 4851616,
+   "fills_30day": 6779381.400000095,
+   "drug_cost": 6666365125.9,
+   "prescribers": 109569,
+   "benes_lower_bound": 607161.0,
+   "rows_benes_suppressed": 82333,
+   "rows": 109569,
+   "cost_per_fill": 983.3294120168406
+  },
+  {
+   "data_year": 2023,
+   "molecule": "Tirzepatide",
+   "brand_name": "Mounjaro",
+   "claims": 1521598,
+   "fills_30day": 1792561.9999999723,
+   "drug_cost": 1965517131.54,
+   "prescribers": 44382,
+   "benes_lower_bound": 164365.0,
+   "rows_benes_suppressed": 36161,
+   "rows": 44382,
+   "cost_per_fill": 1096.4848811589393
+  },
+  {
+   "data_year": 2023,
+   "molecule": "Semaglutide",
+   "brand_name": "Rybelsus",
+   "claims": 755052,
+   "fills_30day": 1169980.8999999997,
+   "drug_cost": 1135016955.41,
+   "prescribers": 29472,
+   "benes_lower_bound": 76910.0,
+   "rows_benes_suppressed": 25161,
+   "rows": 29472,
+   "cost_per_fill": 970.1157988220153
+  },
+  {
+   "data_year": 2023,
+   "molecule": "Liraglutide",
+   "brand_name": "Victoza 3-Pak",
+   "claims": 309275,
+   "fills_30day": 475418.50000000035,
+   "drug_cost": 507547489.27,
+   "prescribers": 15597,
+   "benes_lower_bound": 15384.0,
+   "rows_benes_suppressed": 14651,
+   "rows": 15597,
+   "cost_per_fill": 1067.5804354899938
+  },
+  {
+   "data_year": 2023,
+   "molecule": "Liraglutide",
+   "brand_name": "Victoza 2-Pak",
+   "claims": 116472,
+   "fills_30day": 146930.69999999995,
+   "drug_cost": 109787471.86,
+   "prescribers": 6598,
+   "benes_lower_bound": 5476.0,
+   "rows_benes_suppressed": 6259,
+   "rows": 6598,
+   "cost_per_fill": 747.20580423288
+  },
+  {
+   "data_year": 2023,
+   "molecule": "Exenatide",
+   "brand_name": "Bydureon Bcise",
+   "claims": 109771,
+   "fills_30day": 152042.69999999995,
+   "drug_cost": 128348778.43,
+   "prescribers": 6006,
+   "benes_lower_bound": 3315.0,
+   "rows_benes_suppressed": 5816,
+   "rows": 6006,
+   "cost_per_fill": 844.1627150136117
+  },
+  {
+   "data_year": 2023,
+   "molecule": "Exenatide",
+   "brand_name": "Byetta",
+   "claims": 2699,
+   "fills_30day": 2882.2,
+   "drug_cost": 2453400.99,
+   "prescribers": 219,
+   "benes_lower_bound": NaN,
+   "rows_benes_suppressed": 219,
+   "rows": 219,
+   "cost_per_fill": 851.2251023523698
+  },
+  {
+   "data_year": 2023,
+   "molecule": "Semaglutide",
+   "brand_name": "Wegovy",
+   "claims": 26,
+   "fills_30day": 27.8,
+   "drug_cost": 36076.23,
+   "prescribers": 2,
+   "benes_lower_bound": NaN,
+   "rows_benes_suppressed": 2,
+   "rows": 2,
+   "cost_per_fill": 1297.7061151079138
+  }
+ ],
+ "specialty_latest": [
+  {
+   "data_year": 2023,
+   "specialty": "Family Practice",
+   "claims": 4058365,
+   "fills_30day": 5494465.400000027,
+   "drug_cost": 5339651379.76,
+   "prescribers": 56357,
+   "benes_lower_bound": 447925.0,
+   "rows_benes_suppressed": 89399,
+   "rows": 114249,
+   "cost_per_fill": 971.8236427078008
+  },
+  {
+   "data_year": 2023,
+   "specialty": "Internal Medicine",
+   "claims": 3561480,
+   "fills_30day": 4910692.500000011,
+   "drug_cost": 4765224591.95,
+   "prescribers": 40719,
+   "benes_lower_bound": 476949.0,
+   "rows_benes_suppressed": 62349,
+   "rows": 85560,
+   "cost_per_fill": 970.3773127618944
+  },
+  {
+   "data_year": 2023,
+   "specialty": "Nurse Practitioner",
+   "claims": 2806601,
+   "fills_30day": 3777938.400000021,
+   "drug_cost": 3717053376.04,
+   "prescribers": 42148,
+   "benes_lower_bound": 380447.0,
+   "rows_benes_suppressed": 60075,
+   "rows": 77152,
+   "cost_per_fill": 983.8840612223797
+  },
+  {
+   "data_year": 2023,
+   "specialty": "Endocrinology",
+   "claims": 1996833,
+   "fills_30day": 3078179.299999999,
+   "drug_cost": 3076803489.71,
+   "prescribers": 5725,
+   "benes_lower_bound": 436665.0,
+   "rows_benes_suppressed": 8382,
+   "rows": 20259,
+   "cost_per_fill": 999.5530441355386
+  },
+  {
+   "data_year": 2023,
+   "specialty": "Physician Assistant",
+   "claims": 945025,
+   "fills_30day": 1292004.3999999997,
+   "drug_cost": 1267650503.53,
+   "prescribers": 14361,
+   "benes_lower_bound": 125758.0,
+   "rows_benes_suppressed": 20736,
+   "rows": 26608,
+   "cost_per_fill": 981.1502991243685
+  },
+  {
+   "data_year": 2023,
+   "specialty": "General Practice",
+   "claims": 140577,
+   "fills_30day": 181706.3000000001,
+   "drug_cost": 174838987.45,
+   "prescribers": 2093,
+   "benes_lower_bound": 17293.0,
+   "rows_benes_suppressed": 2842,
+   "rows": 3739,
+   "cost_per_fill": 962.2065247600104
+  },
+  {
+   "data_year": 2023,
+   "specialty": "Cardiology",
+   "claims": 103866,
+   "fills_30day": 138307.5,
+   "drug_cost": 134091049.06,
+   "prescribers": 1539,
+   "benes_lower_bound": 16706.0,
+   "rows_benes_suppressed": 1699,
+   "rows": 2360,
+   "cost_per_fill": 969.5139385788913
+  },
+  {
+   "data_year": 2023,
+   "specialty": "Pharmacist",
+   "claims": 68848,
+   "fills_30day": 98157.90000000002,
+   "drug_cost": 85358591.79,
+   "prescribers": 860,
+   "benes_lower_bound": 15275.0,
+   "rows_benes_suppressed": 1003,
+   "rows": 1748,
+   "cost_per_fill": 869.6049099461173
+  },
+  {
+   "data_year": 2023,
+   "specialty": "Nephrology",
+   "claims": 56744,
+   "fills_30day": 75193.69999999998,
+   "drug_cost": 73164578.75,
+   "prescribers": 802,
+   "benes_lower_bound": 8686.0,
+   "rows_benes_suppressed": 958,
+   "rows": 1320,
+   "cost_per_fill": 973.014743921366
+  },
+  {
+   "data_year": 2023,
+   "specialty": "Geriatric Medicine",
+   "claims": 43911,
+   "fills_30day": 55636.9,
+   "drug_cost": 50285070.56,
+   "prescribers": 703,
+   "benes_lower_bound": 4321.0,
+   "rows_benes_suppressed": 981,
+   "rows": 1207,
+   "cost_per_fill": 903.8079145315429
+  }
+ ],
+ "reconciliation": [
+  {
+   "stage": "1 source = bronze",
+   "check": "2019 rows",
+   "left": 25401870.0,
+   "right": 25401870.0,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "2 bronze = silver + quarantine",
+   "check": "2019 rows",
+   "left": 25401870.0,
+   "right": 25401870.0,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "1 source = bronze",
+   "check": "2020 rows",
+   "left": 25209729.0,
+   "right": 25209729.0,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "2 bronze = silver + quarantine",
+   "check": "2020 rows",
+   "left": 25209729.0,
+   "right": 25209729.0,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "1 source = bronze",
+   "check": "2021 rows",
+   "left": 25231862.0,
+   "right": 25231862.0,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "2 bronze = silver + quarantine",
+   "check": "2021 rows",
+   "left": 25231862.0,
+   "right": 25231862.0,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "1 source = bronze",
+   "check": "2022 rows",
+   "left": 25869521.0,
+   "right": 25869521.0,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "2 bronze = silver + quarantine",
+   "check": "2022 rows",
+   "left": 25869521.0,
+   "right": 25869521.0,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "1 source = bronze",
+   "check": "2023 rows",
+   "left": 26794878.0,
+   "right": 26794878.0,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "2 bronze = silver + quarantine",
+   "check": "2023 rows",
+   "left": 26794878.0,
+   "right": 26794878.0,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "3 silver = gold",
+   "check": "2019 all-drug claims",
+   "left": 1294902607.0,
+   "right": 1294902607.0,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "3 silver = gold",
+   "check": "2019 all-drug cost",
+   "left": 137025088396.64,
+   "right": 137025088396.64,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "3 silver = gold",
+   "check": "2020 all-drug claims",
+   "left": 1291675282.0,
+   "right": 1291675282.0,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "3 silver = gold",
+   "check": "2020 all-drug cost",
+   "left": 150776691854.88,
+   "right": 150776691854.88,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "3 silver = gold",
+   "check": "2021 all-drug claims",
+   "left": 1291283853.0,
+   "right": 1291283853.0,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "3 silver = gold",
+   "check": "2021 all-drug cost",
+   "left": 164225982254.35,
+   "right": 164225982254.35,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "3 silver = gold",
+   "check": "2022 all-drug claims",
+   "left": 1327726106.0,
+   "right": 1327726106.0,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "3 silver = gold",
+   "check": "2022 all-drug cost",
+   "left": 183158961883.13,
+   "right": 183158961883.13,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "3 silver = gold",
+   "check": "2023 all-drug claims",
+   "left": 1393568104.0,
+   "right": 1393568104.0,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "3 silver = gold",
+   "check": "2023 all-drug cost",
+   "left": 212689454816.12,
+   "right": 212689454816.12,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2019 glp1_molecule_year claims",
+   "left": 3638704.0,
+   "right": 3638704.0,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2019 glp1_molecule_year cost",
+   "left": 3927039007.71,
+   "right": 3927039007.71,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2020 glp1_molecule_year claims",
+   "left": 4752325.0,
+   "right": 4752325.0,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2020 glp1_molecule_year cost",
+   "left": 5593287389.04,
+   "right": 5593287389.04,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2021 glp1_molecule_year claims",
+   "left": 6180577.0,
+   "right": 6180577.0,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2021 glp1_molecule_year cost",
+   "left": 7889407664.22,
+   "right": 7889407664.22,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2022 glp1_molecule_year claims",
+   "left": 8382895.0,
+   "right": 8382895.0,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2022 glp1_molecule_year cost",
+   "left": 11315320065.15,
+   "right": 11315320065.15,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2023 glp1_molecule_year claims",
+   "left": 14082516.0,
+   "right": 14082516.0,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2023 glp1_molecule_year cost",
+   "left": 19050638196.1,
+   "right": 19050638196.1,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2019 glp1_brand_year claims",
+   "left": 3638704.0,
+   "right": 3638704.0,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2019 glp1_brand_year cost",
+   "left": 3927039007.71,
+   "right": 3927039007.71,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2020 glp1_brand_year claims",
+   "left": 4752325.0,
+   "right": 4752325.0,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2020 glp1_brand_year cost",
+   "left": 5593287389.04,
+   "right": 5593287389.04,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2021 glp1_brand_year claims",
+   "left": 6180577.0,
+   "right": 6180577.0,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2021 glp1_brand_year cost",
+   "left": 7889407664.22,
+   "right": 7889407664.22,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2022 glp1_brand_year claims",
+   "left": 8382895.0,
+   "right": 8382895.0,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2022 glp1_brand_year cost",
+   "left": 11315320065.15,
+   "right": 11315320065.15,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2023 glp1_brand_year claims",
+   "left": 14082516.0,
+   "right": 14082516.0,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2023 glp1_brand_year cost",
+   "left": 19050638196.1,
+   "right": 19050638196.1,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2019 glp1_state_year claims",
+   "left": 3638704.0,
+   "right": 3638704.0,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2019 glp1_state_year cost",
+   "left": 3927039007.71,
+   "right": 3927039007.71,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2020 glp1_state_year claims",
+   "left": 4752325.0,
+   "right": 4752325.0,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2020 glp1_state_year cost",
+   "left": 5593287389.04,
+   "right": 5593287389.04,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2021 glp1_state_year claims",
+   "left": 6180577.0,
+   "right": 6180577.0,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2021 glp1_state_year cost",
+   "left": 7889407664.22,
+   "right": 7889407664.22,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2022 glp1_state_year claims",
+   "left": 8382895.0,
+   "right": 8382895.0,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2022 glp1_state_year cost",
+   "left": 11315320065.15,
+   "right": 11315320065.15,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2023 glp1_state_year claims",
+   "left": 14082516.0,
+   "right": 14082516.0,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2023 glp1_state_year cost",
+   "left": 19050638196.1,
+   "right": 19050638196.1,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2019 glp1_specialty_year claims",
+   "left": 3638704.0,
+   "right": 3638704.0,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2019 glp1_specialty_year cost",
+   "left": 3927039007.71,
+   "right": 3927039007.71,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2020 glp1_specialty_year claims",
+   "left": 4752325.0,
+   "right": 4752325.0,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2020 glp1_specialty_year cost",
+   "left": 5593287389.04,
+   "right": 5593287389.04,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2021 glp1_specialty_year claims",
+   "left": 6180577.0,
+   "right": 6180577.0,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2021 glp1_specialty_year cost",
+   "left": 7889407664.22,
+   "right": 7889407664.22,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2022 glp1_specialty_year claims",
+   "left": 8382895.0,
+   "right": 8382895.0,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2022 glp1_specialty_year cost",
+   "left": 11315320065.15,
+   "right": 11315320065.15,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2023 glp1_specialty_year claims",
+   "left": 14082516.0,
+   "right": 14082516.0,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2023 glp1_specialty_year cost",
+   "left": 19050638196.1,
+   "right": 19050638196.1,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2019 partd_year_totals glp1 claims",
+   "left": 3638704.0,
+   "right": 3638704.0,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2020 partd_year_totals glp1 claims",
+   "left": 4752325.0,
+   "right": 4752325.0,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2021 partd_year_totals glp1 claims",
+   "left": 6180577.0,
+   "right": 6180577.0,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2022 partd_year_totals glp1 claims",
+   "left": 8382895.0,
+   "right": 8382895.0,
+   "diff": 0.0,
+   "passed": true
+  },
+  {
+   "stage": "4 fact = marts",
+   "check": "2023 partd_year_totals glp1 claims",
+   "left": 14082516.0,
+   "right": 14082516.0,
+   "diff": 0.0,
+   "passed": true
+  }
+ ],
+ "layers": {
+  "bronze": {
+   "2023": 26794878,
+   "2022": 25869521,
+   "2021": 25231862,
+   "2020": 25209729,
+   "2019": 25401870
+  },
+  "silver": {
+   "2023": 26794878,
+   "2022": 25869521,
+   "2021": 25231862,
+   "2019": 25401870,
+   "2020": 25209729
+  },
+  "quarantine": [],
+  "gold": {
+   "prescriber_year": 5148314,
+   "fact_glp1": 1038584,
+   "partd_year_totals": 5,
+   "glp1_molecule_year": 26,
+   "glp1_brand_year": 47,
+   "glp1_state_year": 294,
+   "glp1_specialty_year": 431
+  }
+ },
+ "text2sql": {
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "summary": {
+   "n": 40,
+   "execution_accuracy": 0.825,
+   "sql_errors": 0,
+   "repaired": 0,
+   "ex_aggregation": 1.0,
+   "n_aggregation": 8,
+   "ex_filter": 0.75,
+   "n_filter": 8,
+   "ex_join_ratio": 1.0,
+   "n_join_ratio": 8,
+   "ex_ranking": 0.375,
+   "n_ranking": 8,
+   "ex_time_window": 1.0,
+   "n_time_window": 8
+  },
+  "miss_categories": {
+   "correct": 33,
+   "extra_columns": 7
+  },
+  "records": [
+   {
+    "id": "agg01",
+    "type": "aggregation",
+    "question": "What was total GLP-1 drug cost in 2023?",
+    "sql": "SELECT glp1_drug_cost FROM partd_year_totals WHERE data_year = 2023",
+    "ref_sql": "SELECT glp1_drug_cost FROM partd_year_totals WHERE data_year = 2023",
+    "correct": true,
+    "error": null,
+    "repaired": false,
+    "miss_category": "correct"
+   },
+   {
+    "id": "agg02",
+    "type": "aggregation",
+    "question": "How many GLP-1 claims were there in 2021?",
+    "sql": "SELECT glp1_claims FROM partd_year_totals WHERE data_year = 2021",
+    "ref_sql": "SELECT glp1_claims FROM partd_year_totals WHERE data_year = 2021",
+    "correct": true,
+    "error": null,
+    "repaired": false,
+    "miss_category": "correct"
+   },
+   {
+    "id": "agg03",
+    "type": "aggregation",
+    "question": "How many distinct prescribers wrote any GLP-1 in 2022?",
+    "sql": "SELECT glp1_prescribers FROM partd_year_totals WHERE data_year = 2022",
+    "ref_sql": "SELECT glp1_prescribers FROM partd_year_totals WHERE data_year = 2022",
+    "correct": true,
+    "error": null,
+    "repaired": false,
+    "miss_category": "correct"
+   },
+   {
+    "id": "agg04",
+    "type": "aggregation",
+    "question": "Total semaglutide claims across all five years.",
+    "sql": "SELECT SUM(claims) AS total_semaglutide_claims\nFROM glp1_molecule_year\nWHERE molecule = 'Semaglutide'",
+    "ref_sql": "SELECT SUM(claims) FROM glp1_molecule_year WHERE molecule = 'Semaglutide'",
+    "correct": true,
+    "error": null,
+    "repaired": false,
+    "miss_category": "correct"
+   },
+   {
+    "id": "agg05",
+    "type": "aggregation",
+    "question": "What was the total cost of Ozempic in 2023?",
+    "sql": "SELECT SUM(`drug_cost`) AS total_cost\nFROM `glp1_brand_year`\nWHERE `data_year` = 2023\n  AND `brand_name` = 'Ozempic'",
+    "ref_sql": "SELECT SUM(drug_cost) FROM glp1_brand_year WHERE brand_name = 'Ozempic' AND data_year = 2023",
+    "correct": true,
+    "error": null,
+    "repaired": false,
+    "miss_category": "correct"
+   },
+   {
+    "id": "agg06",
+    "type": "aggregation",
+    "question": "How many 30-day fills of dulaglutide were there in 2020?",
+    "sql": "SELECT fills_30day\nFROM glp1_molecule_year\nWHERE data_year = 2020\n  AND molecule = 'Dulaglutide'",
+    "ref_sql": "SELECT fills_30day FROM glp1_molecule_year WHERE molecule = 'Dulaglutide' AND data_year = 2020",
+    "correct": true,
+    "error": null,
+    "repaired": false,
+    "miss_category": "correct"
+   },
+   {
+    "id": "agg07",
+    "type": "aggregation",
+    "question": "Total GLP-1 spend in Texas in 2023.",
+    "sql": "SELECT SUM(drug_cost) AS total_glp1_spend\nFROM glp1_state_year\nWHERE data_year = 2023\n  AND state = 'TX'",
+    "ref_sql": "SELECT drug_cost FROM glp1_state_year WHERE state = 'TX' AND data_year = 2023",
+    "correct": true,
+    "error": null,
+    "repaired": false,
+    "miss_category": "correct"
+   },
+   {
+    "id": "agg08",
+    "type": "aggregation",
+    "question": "How many GLP-1 claims did endocrinologists write in 2022?",
+    "sql": "SELECT claims\nFROM glp1_specialty_year\nWHERE data_year = 2022\n  AND specialty = 'Endocrinology'",
+    "ref_sql": "SELECT claims FROM glp1_specialty_year WHERE specialty = 'Endocrinology' AND data_year = 2022",
+    "correct": true,
+    "error": null,
+    "repaired": false,
+    "miss_category": "correct"
+   },
+   {
+    "id": "flt01",
+    "type": "filter",
+    "question": "Which GLP-1 molecules had more than 1 million claims in 2023?",
+    "sql": "SELECT molecule FROM glp1_molecule_year WHERE data_year = 2023 AND claims > 1000000",
+    "ref_sql": "SELECT molecule FROM glp1_molecule_year WHERE data_year = 2023 AND claims > 1000000",
+    "correct": true,
+    "error": null,
+    "repaired": false,
+    "miss_category": "correct"
+   },
+   {
+    "id": "flt02",
+    "type": "filter",
+    "question": "List the states with more than $500 million in GLP-1 spend in 2023.",
+    "sql": "SELECT `state`, `drug_cost`\nFROM `glp1_state_year`\nWHERE `data_year` = 2023\n  AND `drug_cost` > 500000000\nORDER BY `drug_cost` DESC",
+    "ref_sql": "SELECT state FROM glp1_state_year WHERE data_year = 2023 AND drug_cost > 500000000",
+    "correct": false,
+    "error": null,
+    "repaired": false,
+    "miss_category": "extra_columns"
+   },
+   {
+    "id": "flt03",
+    "type": "filter",
+    "question": "Which brands of semaglutide appear in the 2023 data?",
+    "sql": "SELECT DISTINCT brand_name\nFROM glp1_brand_year\nWHERE data_year = 2023\n  AND molecule = 'Semaglutide'",
+    "ref_sql": "SELECT DISTINCT brand_name FROM glp1_brand_year WHERE molecule = 'Semaglutide' AND data_year = 2023",
+    "correct": true,
+    "error": null,
+    "repaired": false,
+    "miss_category": "correct"
+   },
+   {
+    "id": "flt04",
+    "type": "filter",
+    "question": "In which years did tirzepatide have any claims?",
+    "sql": "SELECT DISTINCT data_year\nFROM glp1_molecule_year\nWHERE molecule = 'Tirzepatide' AND claims > 0\nORDER BY data_year",
+    "ref_sql": "SELECT data_year FROM glp1_molecule_year WHERE molecule = 'Tirzepatide' AND claims > 0",
+    "correct": true,
+    "error": null,
+    "repaired": false,
+    "miss_category": "correct"
+   },
+   {
+    "id": "flt05",
+    "type": "filter",
+    "question": "How many prescribers wrote at least 1,000 GLP-1 claims in 2023 (summed across brands, excluding insulin combinations)?",
+    "sql": "SELECT COUNT(*) FROM (SELECT npi FROM fact_glp1 WHERE data_year = 2023 AND is_insulin_combo = false GROUP BY npi HAVING SUM(claims) >= 1000) t",
+    "ref_sql": "SELECT COUNT(*) FROM (SELECT npi FROM fact_glp1 WHERE data_year = 2023 AND NOT is_insulin_combo GROUP BY npi HAVING SUM(claims) >= 1000)",
+    "correct": true,
+    "error": null,
+    "repaired": false,
+    "miss_category": "correct"
+   },
+   {
+    "id": "flt06",
+    "type": "filter",
+    "question": "Which specialties had GLP-1 spend above $1 billion in 2023?",
+    "sql": "SELECT specialty, drug_cost\nFROM glp1_specialty_year\nWHERE data_year = 2023\n  AND drug_cost > 1000000000",
+    "ref_sql": "SELECT specialty FROM glp1_specialty_year WHERE data_year = 2023 AND drug_cost > 1000000000",
+    "correct": false,
+    "error": null,
+    "repaired": false,
+    "miss_category": "extra_columns"
+   },
+   {
+    "id": "flt07",
+    "type": "filter",
+    "question": "How many prescriber-brand rows for insulin plus GLP-1 combinations are there in 2022?",
+    "sql": "SELECT COUNT(*) FROM fact_glp1 WHERE data_year = 2022 AND is_insulin_combo = true",
+    "ref_sql": "SELECT COUNT(*) FROM fact_glp1 WHERE data_year = 2022 AND is_insulin_combo",
+    "correct": true,
+    "error": null,
+    "repaired": false,
+    "miss_category": "correct"
+   },
+   {
+    "id": "flt08",
+    "type": "filter",
+    "question": "Which molecules had a cost per 30-day fill above $800 in 2023?",
+    "sql": "SELECT molecule FROM glp1_molecule_year WHERE data_year = 2023 AND cost_per_fill > 800",
+    "ref_sql": "SELECT molecule FROM glp1_molecule_year WHERE data_year = 2023 AND cost_per_fill > 800",
+    "correct": true,
+    "error": null,
+    "repaired": false,
+    "miss_category": "correct"
+   },
+   {
+    "id": "tim01",
+    "type": "time_window",
+    "question": "Show GLP-1 drug cost by year from 2019 to 2023.",
+    "sql": "SELECT data_year, glp1_drug_cost\nFROM partd_year_totals\nWHERE data_year BETWEEN 2019 AND 2023\nORDER BY data_year",
+    "ref_sql": "SELECT data_year, glp1_drug_cost FROM partd_year_totals ORDER BY data_year",
+    "correct": true,
+    "error": null,
+    "repaired": false,
+    "miss_category": "correct"
+   },
+   {
+    "id": "tim02",
+    "type": "time_window",
+    "question": "By how much did total GLP-1 spend grow from 2019 to 2023, in dollars?",
+    "sql": "WITH spend AS (\n  SELECT data_year, glp1_drug_cost\n  FROM partd_year_totals\n  WHERE data_year IN (2019, 2023)\n)\nSELECT \n  MAX(CASE WHEN data_year = 2023 THEN glp1_drug_cost END) - \n  MAX(CASE WHEN data_year = 2019 THEN glp1_drug_cost END) AS glp1_spend_growth\nFROM spend",
+    "ref_sql": "SELECT MAX(CASE WHEN data_year = 2023 THEN glp1_drug_cost END) - MAX(CASE WHEN data_year = 2019 THEN glp1_drug_cost END) FROM partd_year_totals",
+    "correct": true,
+    "error": null,
+    "repaired": false,
+    "miss_category": "correct"
+   },
+   {
+    "id": "tim03",
+    "type": "time_window",
+    "question": "What was the ratio of 2023 to 2019 semaglutide claims?",
+    "sql": "WITH sema AS (\n  SELECT data_year, claims\n  FROM glp1_molecule_year\n  WHERE molecule = 'Semaglutide' AND data_year IN (2019, 2023)\n)\nSELECT \n  MAX(CASE WHEN data_year = 2023 THEN claims END) / MAX(CASE WHEN data_year = 2019 THEN claims END) AS ratio_2023_to_2019\nFROM sema",
+    "ref_sql": "SELECT MAX(CASE WHEN data_year = 2023 THEN claims END) / MAX(CASE WHEN data_year = 2019 THEN claims END) FROM glp1_molecule_year WHERE molecule = 'Semaglutide'",
+    "correct": true,
+    "error": null,
+    "repaired": false,
+    "miss_category": "correct"
+   },
+   {
+    "id": "tim04",
+    "type": "time_window",
+    "question": "Show the GLP-1 share of all Part D drug cost for each year.",
+    "sql": "SELECT data_year, glp1_cost_share\nFROM partd_year_totals\nORDER BY data_year",
+    "ref_sql": "SELECT data_year, glp1_cost_share FROM partd_year_totals ORDER BY data_year",
+    "correct": true,
+    "error": null,
+    "repaired": false,
+    "miss_category": "correct"
+   },
+   {
+    "id": "tim05",
+    "type": "time_window",
+    "question": "Total GLP-1 claims in 2021 through 2023 combined.",
+    "sql": "SELECT SUM(glp1_claims) AS total_glp1_claims\nFROM partd_year_totals\nWHERE data_year BETWEEN 2021 AND 2023",
+    "ref_sql": "SELECT SUM(glp1_claims) FROM partd_year_totals WHERE data_year BETWEEN 2021 AND 2023",
+    "correct": true,
+    "error": null,
+    "repaired": false,
+    "miss_category": "correct"
+   },
+   {
+    "id": "tim06",
+    "type": "time_window",
+    "question": "Show liraglutide claims per year.",
+    "sql": "SELECT data_year, claims\nFROM glp1_molecule_year\nWHERE molecule = 'Liraglutide'\nORDER BY data_year",
+    "ref_sql": "SELECT data_year, claims FROM glp1_molecule_year WHERE molecule = 'Liraglutide' ORDER BY data_year",
+    "correct": true,
+    "error": null,
+    "repaired": false,
+    "miss_category": "correct"
+   },
+   {
+    "id": "tim07",
+    "type": "time_window",
+    "question": "In which year was dulaglutide claim volume highest?",
+    "sql": "SELECT data_year FROM glp1_molecule_year WHERE molecule = 'Dulaglutide' ORDER BY claims DESC LIMIT 1",
+    "ref_sql": "SELECT data_year FROM glp1_molecule_year WHERE molecule = 'Dulaglutide' ORDER BY claims DESC LIMIT 1",
+    "correct": true,
+    "error": null,
+    "repaired": false,
+    "miss_category": "correct"
+   },
+   {
+    "id": "tim08",
+    "type": "time_window",
+    "question": "What was the year-over-year growth rate of GLP-1 claims from 2022 to 2023, as a fraction?",
+    "sql": "SELECT \n  (MAX(CASE WHEN data_year = 2023 THEN glp1_claims END) - MAX(CASE WHEN data_year = 2022 THEN glp1_claims END)) \n  / MAX(CASE WHEN data_year = 2022 THEN glp1_claims END) AS yoy_growth_rate\nFROM partd_year_totals\nWHERE data_year IN (2022, 2023)",
+    "ref_sql": "SELECT MAX(CASE WHEN data_year = 2023 THEN glp1_claims END) / MAX(CASE WHEN data_year = 2022 THEN glp1_claims END) - 1 FROM partd_year_totals",
+    "correct": true,
+    "error": null,
+    "repaired": false,
+    "miss_category": "correct"
+   },
+   {
+    "id": "rnk01",
+    "type": "ranking",
+    "question": "Top 5 states by GLP-1 claims in 2023.",
+    "sql": "SELECT state, claims\nFROM glp1_state_year\nWHERE data_year = 2023\nORDER BY claims DESC\nLIMIT 5",
+    "ref_sql": "SELECT state FROM glp1_state_year WHERE data_year = 2023 ORDER BY claims DESC LIMIT 5",
+    "correct": false,
+    "error": null,
+    "repaired": false,
+    "miss_category": "extra_columns"
+   },
+   {
+    "id": "rnk02",
+    "type": "ranking",
+    "question": "Rank GLP-1 molecules by 2023 drug cost, highest first.",
+    "sql": "SELECT molecule, drug_cost\nFROM glp1_molecule_year\nWHERE data_year = 2023\nORDER BY drug_cost DESC",
+    "ref_sql": "SELECT molecule FROM glp1_molecule_year WHERE data_year = 2023 ORDER BY drug_cost DESC",
+    "correct": false,
+    "error": null,
+    "repaired": false,
+    "miss_category": "extra_columns"
+   },
+   {
+    "id": "rnk03",
+    "type": "ranking",
+    "question": "Top 3 GLP-1 brands by claims in 2022.",
+    "sql": "SELECT brand_name, claims\nFROM glp1_brand_year\nWHERE data_year = 2022\nORDER BY claims DESC\nLIMIT 3",
+    "ref_sql": "SELECT brand_name FROM glp1_brand_year WHERE data_year = 2022 ORDER BY claims DESC LIMIT 3",
+    "correct": false,
+    "error": null,
+    "repaired": false,
+    "miss_category": "extra_columns"
+   },
+   {
+    "id": "rnk04",
+    "type": "ranking",
+    "question": "Which 5 specialties wrote the most GLP-1 claims in 2023?",
+    "sql": "SELECT specialty, claims\nFROM glp1_specialty_year\nWHERE data_year = 2023\nORDER BY claims DESC\nLIMIT 5",
+    "ref_sql": "SELECT specialty FROM glp1_specialty_year WHERE data_year = 2023 ORDER BY claims DESC LIMIT 5",
+    "correct": false,
+    "error": null,
+    "repaired": false,
+    "miss_category": "extra_columns"
+   },
+   {
+    "id": "rnk05",
+    "type": "ranking",
+    "question": "Which state code (territories included) had the highest GLP-1 cost per 30-day fill in 2023?",
+    "sql": "SELECT `state` FROM `glp1_state_year` WHERE `data_year` = 2023 ORDER BY `cost_per_fill` DESC LIMIT 1",
+    "ref_sql": "SELECT state FROM glp1_state_year WHERE data_year = 2023 ORDER BY cost_per_fill DESC LIMIT 1",
+    "correct": true,
+    "error": null,
+    "repaired": false,
+    "miss_category": "correct"
+   },
+   {
+    "id": "rnk06",
+    "type": "ranking",
+    "question": "NPIs of the top 3 GLP-1 prescribers by claims in 2023, excluding insulin combinations.",
+    "sql": "SELECT npi\nFROM fact_glp1\nWHERE data_year = 2023\n  AND is_insulin_combo = false\nGROUP BY npi\nORDER BY SUM(claims) DESC\nLIMIT 3",
+    "ref_sql": "SELECT npi FROM fact_glp1 WHERE data_year = 2023 AND NOT is_insulin_combo GROUP BY npi ORDER BY SUM(claims) DESC LIMIT 3",
+    "correct": true,
+    "error": null,
+    "repaired": false,
+    "miss_category": "correct"
+   },
+   {
+    "id": "rnk07",
+    "type": "ranking",
+    "question": "Which brand had the lowest claims among brands with any 2023 claims?",
+    "sql": "SELECT brand_name FROM glp1_brand_year WHERE data_year = 2023 AND claims > 0 ORDER BY claims ASC LIMIT 1",
+    "ref_sql": "SELECT brand_name FROM glp1_brand_year WHERE data_year = 2023 ORDER BY claims ASC LIMIT 1",
+    "correct": true,
+    "error": null,
+    "repaired": false,
+    "miss_category": "correct"
+   },
+   {
+    "id": "rnk08",
+    "type": "ranking",
+    "question": "Bottom 3 state codes by GLP-1 prescriber count in 2023, counting every code in the table.",
+    "sql": "SELECT state, prescribers\nFROM glp1_state_year\nWHERE data_year = 2023\nORDER BY prescribers ASC\nLIMIT 3",
+    "ref_sql": "SELECT state FROM glp1_state_year WHERE data_year = 2023 ORDER BY prescribers ASC LIMIT 3",
+    "correct": false,
+    "error": null,
+    "repaired": false,
+    "miss_category": "extra_columns"
+   },
+   {
+    "id": "jn01",
+    "type": "join_ratio",
+    "question": "What share of all Part D prescribers wrote a GLP-1 in 2023?",
+    "sql": "SELECT glp1_prescribers / prescribers AS glp1_prescriber_share FROM partd_year_totals WHERE data_year = 2023",
+    "ref_sql": "SELECT glp1_prescribers / prescribers FROM partd_year_totals WHERE data_year = 2023",
+    "correct": true,
+    "error": null,
+    "repaired": false,
+    "miss_category": "correct"
+   },
+   {
+    "id": "jn02",
+    "type": "join_ratio",
+    "question": "What share of 2023 GLP-1 claims came from semaglutide?",
+    "sql": "SELECT SUM(CASE WHEN molecule = 'Semaglutide' THEN claims ELSE 0 END) / SUM(claims) AS semaglutide_claim_share FROM glp1_molecule_year WHERE data_year = 2023",
+    "ref_sql": "SELECT SUM(CASE WHEN molecule = 'Semaglutide' THEN claims END) / SUM(claims) FROM glp1_molecule_year WHERE data_year = 2023",
+    "correct": true,
+    "error": null,
+    "repaired": false,
+    "miss_category": "correct"
+   },
+   {
+    "id": "jn03",
+    "type": "join_ratio",
+    "question": "What share of 2023 GLP-1 claims were written by nurse practitioners?",
+    "sql": "SELECT\n  SUM(CASE WHEN specialty = 'Nurse Practitioner' THEN claims ELSE 0 END) / SUM(claims) AS np_claim_share\nFROM glp1_specialty_year\nWHERE data_year = 2023",
+    "ref_sql": "SELECT MAX(CASE WHEN specialty = 'Nurse Practitioner' THEN claims END) / SUM(claims) FROM glp1_specialty_year WHERE data_year = 2023",
+    "correct": true,
+    "error": null,
+    "repaired": false,
+    "miss_category": "correct"
+   },
+   {
+    "id": "jn04",
+    "type": "join_ratio",
+    "question": "Average GLP-1 claims per GLP-1 prescriber in 2023.",
+    "sql": "SELECT glp1_claims * 1.0 / glp1_prescribers AS avg_glp1_claims_per_prescriber\nFROM partd_year_totals\nWHERE data_year = 2023",
+    "ref_sql": "SELECT glp1_claims / glp1_prescribers FROM partd_year_totals WHERE data_year = 2023",
+    "correct": true,
+    "error": null,
+    "repaired": false,
+    "miss_category": "correct"
+   },
+   {
+    "id": "jn05",
+    "type": "join_ratio",
+    "question": "How many distinct cities in Ohio had a GLP-1 prescriber in 2023?",
+    "sql": "SELECT COUNT(DISTINCT py.city) AS distinct_cities\nFROM prescriber_year py\nWHERE py.data_year = 2023\n  AND py.state = 'OH'\n  AND EXISTS (\n    SELECT 1\n    FROM fact_glp1 fg\n    WHERE fg.npi = py.npi\n      AND fg.data_year = 2023\n  )",
+    "ref_sql": "SELECT COUNT(DISTINCT p.city) FROM fact_glp1 f JOIN prescriber_year p ON p.npi = f.npi AND p.data_year = f.data_year WHERE f.data_year = 2023 AND f.state = 'OH'",
+    "correct": true,
+    "error": null,
+    "repaired": false,
+    "miss_category": "correct"
+   },
+   {
+    "id": "jn06",
+    "type": "join_ratio",
+    "question": "What fraction of 2023 Mounjaro claims were for beneficiaries 65 or older?",
+    "sql": "SELECT SUM(ge65_claims) * 1.0 / SUM(claims) AS ge65_claim_fraction\nFROM fact_glp1\nWHERE data_year = 2023 AND brand_name = 'Mounjaro'",
+    "ref_sql": "SELECT SUM(ge65_claims) / SUM(claims) FROM fact_glp1 WHERE data_year = 2023 AND brand_name = 'Mounjaro'",
+    "correct": true,
+    "error": null,
+    "repaired": false,
+    "miss_category": "correct"
+   },
+   {
+    "id": "jn07",
+    "type": "join_ratio",
+    "question": "What share of 2023 fact_glp1 rows (excluding insulin combinations) have a suppressed beneficiary count?",
+    "sql": "SELECT SUM(CASE WHEN benes_suppressed THEN 1 ELSE 0 END) / COUNT(*) AS suppressed_share\nFROM fact_glp1\nWHERE data_year = 2023\n  AND is_insulin_combo = false",
+    "ref_sql": "SELECT AVG(CAST(benes_suppressed AS INT)) FROM fact_glp1 WHERE data_year = 2023 AND NOT is_insulin_combo",
+    "correct": true,
+    "error": null,
+    "repaired": false,
+    "miss_category": "correct"
+   },
+   {
+    "id": "jn08",
+    "type": "join_ratio",
+    "question": "Average 2023 GLP-1 cost per claim in California.",
+    "sql": "SELECT drug_cost / claims AS avg_cost_per_claim FROM glp1_state_year WHERE data_year = 2023 AND state = 'CA'",
+    "ref_sql": "SELECT drug_cost / claims FROM glp1_state_year WHERE data_year = 2023 AND state = 'CA'",
+    "correct": true,
+    "error": null,
+    "repaired": false,
+    "miss_category": "correct"
+   }
+  ]
+ }
+}
