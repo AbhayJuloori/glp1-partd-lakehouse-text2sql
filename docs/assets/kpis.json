@@ -117,7 +117,7 @@
    "fills_30day": 59.2,
    "drug_cost": 38304.19,
    "prescribers": 1,
-   "benes_lower_bound": NaN,
+   "benes_lower_bound": null,
    "rows_benes_suppressed": 1,
    "rows": 1,
    "cost_per_fill": 647.0302364864865
@@ -177,7 +177,7 @@
    "fills_30day": 49.0,
    "drug_cost": 32787.94,
    "prescribers": 1,
-   "benes_lower_bound": NaN,
+   "benes_lower_bound": null,
    "rows_benes_suppressed": 1,
    "rows": 1,
    "cost_per_fill": 669.1416326530613
@@ -237,7 +237,7 @@
    "fills_30day": 54.4,
    "drug_cost": 39400.54,
    "prescribers": 2,
-   "benes_lower_bound": NaN,
+   "benes_lower_bound": null,
    "rows_benes_suppressed": 2,
    "rows": 2,
    "cost_per_fill": 724.2746323529412
@@ -309,7 +309,7 @@
    "fills_30day": 12.0,
    "drug_cost": 8715.96,
    "prescribers": 1,
-   "benes_lower_bound": NaN,
+   "benes_lower_bound": null,
    "rows_benes_suppressed": 1,
    "rows": 1,
    "cost_per_fill": 726.3299999999999
@@ -475,7 +475,7 @@
    "fills_30day": 2882.2,
    "drug_cost": 2453400.99,
    "prescribers": 219,
-   "benes_lower_bound": NaN,
+   "benes_lower_bound": null,
    "rows_benes_suppressed": 219,
    "rows": 219,
    "cost_per_fill": 851.2251023523698
@@ -488,7 +488,7 @@
    "fills_30day": 27.8,
    "drug_cost": 36076.23,
    "prescribers": 2,
-   "benes_lower_bound": NaN,
+   "benes_lower_bound": null,
    "rows_benes_suppressed": 2,
    "rows": 2,
    "cost_per_fill": 1297.7061151079138

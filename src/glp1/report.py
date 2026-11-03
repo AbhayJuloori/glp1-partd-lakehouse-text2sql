@@ -38,6 +38,19 @@ def _f(df):
     return df.apply(lambda c: c.astype(float) if c.dtype == object and c.map(lambda v: hasattr(v, "as_tuple")).any() else c)
 
 
+def _clean(o):
+    """NaN (empty sums of suppressed counts) is not valid JSON; write null."""
+    if isinstance(o, dict):
+        return {k: _clean(v) for k, v in o.items()}
+    if isinstance(o, list):
+        return [_clean(v) for v in o]
+    if isinstance(o, float) and o != o:
+        return None
+    if hasattr(o, "as_tuple"):
+        return float(o)
+    return o
+
+
 def main() -> None:
     ASSETS.mkdir(parents=True, exist_ok=True)
     tot = _f(pd.read_parquet(REPORTS / "partd_year_totals.parquet")).sort_values("data_year")
@@ -110,7 +123,7 @@ def main() -> None:
         ax.yaxis.set_major_formatter(matplotlib.ticker.PercentFormatter(1.0))
         _style(ax, f"Text to SQL execution accuracy by question type (overall {s['execution_accuracy']:.0%})")
         _save(fig, "text2sql_accuracy.png")
-    (ASSETS / "kpis.json").write_text(json.dumps(kpis, indent=1, default=float))
+    (ASSETS / "kpis.json").write_text(json.dumps(_clean(kpis), indent=1, default=float, allow_nan=False))
     print("report written")
 
 
