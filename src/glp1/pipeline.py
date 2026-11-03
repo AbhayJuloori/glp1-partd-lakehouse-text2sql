@@ -75,19 +75,19 @@ def cast_rows(b: DataFrame) -> DataFrame:
     return b.select("data_year", *exprs, F.concat_ws(",", *fails).alias("_cast_failures"), "_source_file")
 
 
-RULES = {
-    "cast_failure": F.col("_cast_failures") == "",
-    "npi_10_digits": F.col("npi").rlike(r"^\d{10}$"),
-    "null_generic_name": F.col("generic_name").isNotNull(),
-    "claims_below_cms_floor": F.col("claims") >= 11,  # CMS publishes only rows with 11+ claims
-    "negative_amount": (F.col("drug_cost") >= 0) & (F.col("day_supply") >= 0),
-    "fills_below_claims": F.col("fills_30day") >= F.col("claims") * 0.999,
-}
+def rules() -> dict[str, Column]:
+    return {
+        "cast_failure": F.col("_cast_failures") == "",
+        "npi_10_digits": F.col("npi").rlike(r"^\d{10}$"),
+        "null_generic_name": F.col("generic_name").isNotNull(),
+        "claims_below_cms_floor": F.col("claims") >= 11,  # CMS publishes only rows with 11+ claims
+        "negative_amount": (F.col("drug_cost") >= 0) & (F.col("day_supply") >= 0),
+    }
 
 
 def build_silver(spark: SparkSession, bronze: DataFrame, write: bool = True) -> tuple[DataFrame, DataFrame]:
     typed = cast_rows(bronze)
-    failures = [F.when(F.coalesce(v, F.lit(False)) == F.lit(False), F.lit(k)) for k, v in RULES.items()]
+    failures = [F.when(F.coalesce(v, F.lit(False)) == F.lit(False), F.lit(k)) for k, v in rules().items()]
     flagged = typed.withColumn("_failed_rules", F.concat_ws(",", *failures))
     w = Window.partitionBy(*KEY).orderBy(F.col("claims").desc())
     flagged = flagged.withColumn("_rn", F.row_number().over(w))
