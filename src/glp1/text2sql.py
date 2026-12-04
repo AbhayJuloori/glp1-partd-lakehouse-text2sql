@@ -90,7 +90,12 @@ class Text2SQL:
             msgs += [{"role": "assistant", "content": raw},
                      {"role": "user", "content": f"Spark raised: {err}\nReturn a corrected query only."}]
             try:
+                t0 = time.time()
                 resp = self.llm(msgs, model=self.model)
+                # latency and tokens cover both calls, so a repaired answer is not reported as cheaper
+                rec["latency_s"] = (rec["latency_s"] or 0) + (resp.get("_latency_s") or time.time() - t0)
+                if rec["tokens"] is not None:
+                    rec["tokens"] += (resp.get("usage") or {}).get("total_tokens") or 0
                 sql = extract_sql(resp["choices"][0]["message"]["content"] or "")
                 rec.update(sql=sql, repaired=True)
                 rec["rows"] = [tuple(r) for r in self.spark.sql(sql).collect()]

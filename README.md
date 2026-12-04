@@ -62,7 +62,8 @@ gold + docs/schema.md ─► text to SQL agent ─► Spark SQL ─► execution
 - **Golden set** (`eval/golden.py`). 40 questions with hand-written reference SQL, 8 each
   of aggregation, filter, time window, ranking, and join/ratio. A prediction counts only if
   its result set equals the reference result set (numbers to 1e-6 relative, row order
-  only where the question implies it, column order ignored). Each run logs parameters, the
+  only where the question implies it, columns may come in any order but one column mapping
+  must hold for every row). Each run logs parameters, the
   system prompt, per-type accuracy and a per-question table to MLflow (`mlflow.db`).
   `src/glp1/diagnose.py` re-runs the stored SQL to classify misses without new model calls.
 
@@ -101,7 +102,9 @@ In 2023 family practice (4.06M claims), internal medicine (3.56M) and nurse prac
 | Join / ratio | 8 / 8 |
 | **Overall** | **33 / 40 = 82.5%** |
 
-No query failed to run and none needed the repair round. All 7 misses are the same kind:
+No query failed to run and none needed the repair round. (A December fix stopped the
+comparator from reordering values inside each row; every counted answer but one returns a
+single column, and that one matches the reference column order, so the score is unchanged.) All 7 misses are the same kind:
 the model returned the right rows plus a metric column the question did not ask for (for
 example the state *and* its claims for "top 5 states"). Strict result-set matching scores
 those as wrong, and that is the number reported; the split by question type shows the

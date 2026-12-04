@@ -10,6 +10,7 @@ for questions marked ordered, column order ignored.
 from __future__ import annotations
 
 import argparse
+import itertools
 import json
 import math
 import sys
@@ -34,8 +35,7 @@ def _norm(v):
 
 
 def _row_key(row):
-    vals = [_norm(v) for v in row]
-    return tuple(sorted(vals, key=lambda x: (str(type(x)), str(x) if not isinstance(x, float) else x)))
+    return tuple(_norm(v) for v in row)
 
 
 def _eq(a, b) -> bool:
@@ -50,23 +50,34 @@ def _eq(a, b) -> bool:
     return True
 
 
+def _rows_match(p, g, ordered: bool) -> bool:
+    if ordered:
+        return all(_eq(a, b) for a, b in zip(p, g))
+    remaining = list(g)  # greedy multiset match tolerates near-equal floats
+    for a in p:
+        hit = next((i for i, b in enumerate(remaining) if _eq(a, b)), None)
+        if hit is None:
+            return False
+        remaining.pop(hit)
+    return True
+
+
 def results_match(pred, gold, ordered: bool) -> bool:
+    """Execution match. Column order may differ from the reference, but one column mapping
+    must hold for every row; values are never reshuffled within a row."""
     if pred is None or len(pred) != len(gold):
         return False
     p = [_row_key(r) for r in pred]
     g = [_row_key(r) for r in gold]
-    if not ordered:
-        p, g = sorted(p, key=repr), sorted(g, key=repr)
-        if not all(_eq(a, b) for a, b in zip(p, g)):
-            # repr ordering can differ for near-equal floats; fall back to greedy matching
-            remaining = list(g)
-            for a in p:
-                hit = next((i for i, b in enumerate(remaining) if _eq(a, b)), None)
-                if hit is None:
-                    return False
-                remaining.pop(hit)
+    if not g:
         return True
-    return all(_eq(a, b) for a, b in zip(p, g))
+    width = len(g[0])
+    if any(len(r) != width for r in p + g):
+        return False
+    for perm in itertools.permutations(range(width)):
+        if _rows_match([tuple(r[i] for i in perm) for r in p], g, ordered):
+            return True
+    return False
 
 
 def register(spark):
