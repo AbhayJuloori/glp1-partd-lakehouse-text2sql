@@ -109,10 +109,10 @@ def main() -> None:
     ev = REPORTS / "text2sql_eval.json"
     if ev.exists():
         e = json.loads(ev.read_text())
-        kpis["text2sql"] = {"model": e["model"], "summary": e["summary"], "miss_categories": e.get("miss_categories"),
+        s = e["summary"]  # Includes serving metrics when available in the evaluation.
+        kpis["text2sql"] = {"model": e["model"], "summary": s, "miss_categories": e.get("miss_categories"),
                             "records": [{k: r.get(k) for k in ["id", "type", "question", "sql", "ref_sql", "correct", "error", "repaired", "miss_category"]}
                                         for r in e["records"]]}
-        s = e["summary"]
         types = [k[3:] for k in s if k.startswith("ex_") and k != "execution_accuracy"]
         fig, ax = plt.subplots(figsize=(6, 3.2))
         ax.bar(types, [s[f"ex_{t}"] for t in types], color="#2f6fb0")
