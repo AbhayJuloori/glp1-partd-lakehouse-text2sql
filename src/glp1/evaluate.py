@@ -17,6 +17,7 @@ import sys
 import time
 from collections import defaultdict
 from decimal import Decimal
+from statistics import mean, median, quantiles
 
 from glp1.config import LAKE_DIR, REPO_ROOT, read_table
 from glp1.text2sql import DEFAULT_MODEL, PROMPT_VERSION, Text2SQL
@@ -110,6 +111,15 @@ def summarize(records: list[dict]) -> dict:
     for t, v in sorted(by.items()):
         s[f"ex_{t}"] = sum(v) / len(v)
         s[f"n_{t}"] = len(v)
+    latencies = [r["latency_s"] for r in records if r.get("latency_s") is not None]
+    tokens = [r["tokens"] for r in records if r.get("tokens") is not None]
+    if latencies:
+        s["latency_p50_s"] = median(latencies)
+        s["latency_p95_s"] = (
+            quantiles(latencies, n=20, method="inclusive")[-1] if len(latencies) > 1 else latencies[0]
+        )
+    if tokens:
+        s["mean_tokens"] = mean(tokens)
     return s
 
 

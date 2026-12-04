@@ -59,3 +59,20 @@ def test_summary_by_type():
             {"type": "b", "correct": True, "error": None, "repaired": False}]
     s = summarize(recs)
     assert s["execution_accuracy"] == 2 / 3 and s["ex_a"] == 0.5 and s["sql_errors"] == 1
+    assert {"latency_p50_s", "latency_p95_s", "mean_tokens"}.isdisjoint(s)
+
+
+@pytest.mark.parametrize(
+    "metrics,p50,p95,mean_tokens",
+    [
+        ([{"latency_s": 0.0, "tokens": 0}], 0.0, 0.0, 0),
+        ([{"latency_s": 2.0, "tokens": 30}, {"latency_s": 1.0, "tokens": None},
+          {"latency_s": None, "tokens": 10}, {}], 1.5, 1.95, 20),
+    ],
+)
+def test_summary_serving_metrics(metrics, p50, p95, mean_tokens):
+    records = [dict(type="a", correct=False, error="x", repaired=True, **m) for m in metrics]
+    summary = summarize(records)
+    assert summary["latency_p50_s"] == pytest.approx(p50)
+    assert summary["latency_p95_s"] == pytest.approx(p95)
+    assert summary["mean_tokens"] == mean_tokens
